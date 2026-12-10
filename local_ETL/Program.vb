@@ -20,6 +20,8 @@ Module Program
                 objm_Process = New clsChessGameAnalysis
             Case "UNANALYZEDCHESSGAMES"
                 objm_Process = New clsUnanalyzedChessGames
+            Case "MOVECOMPLEXITY"
+                objm_Process = New clsMoveComplexity
             Case Else
                 Throw New Exception($"Invalid process name '{strl_Process}' or process not currently supported")
         End Select

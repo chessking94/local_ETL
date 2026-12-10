@@ -34,6 +34,7 @@ Friend MustInherit Class clsBase
         ChessGameAnalysis = 1
         LichessEvaluations = 2
         UnanalyzedChessGames = 3
+        MoveComplexity = 4
     End Enum
 #End Region
 
